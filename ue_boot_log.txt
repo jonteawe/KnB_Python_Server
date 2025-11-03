@@ -1,0 +1,313 @@
+[2025-10-20 14:48:43.137115] === Unreal launched Python process ===
+[2025-10-20 14:48:43.138135] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-20 14:48:43.139128] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-20 14:48:43.540606] Imported server.py successfully.
+[2025-10-20 14:48:43.540606] Running server.main()...
+[2025-10-20 14:48:55.465009] === Unreal launched Python process ===
+[2025-10-20 14:48:55.466018] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-20 14:48:55.466018] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-20 14:48:55.861528] Imported server.py successfully.
+[2025-10-20 14:48:55.868087] Running server.main()...
+[2025-10-20 15:52:29.013012] === Unreal launched Python process ===
+[2025-10-20 15:52:29.014357] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-20 15:52:29.014357] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-20 15:52:29.658243] Imported server.py successfully.
+[2025-10-20 15:52:29.658243] Running server.main()...
+[2025-10-20 16:01:57.277950] === Unreal launched Python process ===
+[2025-10-20 16:01:57.277950] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-20 16:01:57.279340] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-20 16:01:57.918007] Imported server.py successfully.
+[2025-10-20 16:01:57.918007] Running server.main()...
+[2025-10-21 12:30:29.943800] === Unreal launched Python process ===
+[2025-10-21 12:30:29.943800] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 12:30:29.943800] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 12:30:30.506007] Imported server.py successfully.
+[2025-10-21 12:30:30.507009] Running server.main()...
+[2025-10-21 12:31:05.512292] === Unreal launched Python process ===
+[2025-10-21 12:31:05.512292] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 12:31:05.513250] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 12:31:06.209409] Imported server.py successfully.
+[2025-10-21 12:31:06.210412] Running server.main()...
+[2025-10-21 14:28:39.409797] === Unreal launched Python process ===
+[2025-10-21 14:28:39.411308] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 14:28:39.411308] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 14:28:39.987969] Imported server.py successfully.
+[2025-10-21 14:28:39.988965] Running server.main()...
+[2025-10-21 16:05:43.436218] === Unreal launched Python process ===
+[2025-10-21 16:05:43.436218] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 16:05:43.437217] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 16:05:43.977193] Imported server.py successfully.
+[2025-10-21 16:05:43.977193] Running server.main()...
+[2025-10-21 16:05:43.979185] SERVER MAIN FAILED: [WinError 10048] Normalt tillåts bara en användare för varje socketadress (protokoll/nätverkadress/port)
+[2025-10-21 16:06:00.952091] === Unreal launched Python process ===
+[2025-10-21 16:06:00.953091] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 16:06:00.953091] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 16:06:01.356286] Imported server.py successfully.
+[2025-10-21 16:06:01.356286] Running server.main()...
+[2025-10-21 16:06:01.357285] SERVER MAIN FAILED: [WinError 10048] Normalt tillåts bara en användare för varje socketadress (protokoll/nätverkadress/port)
+[2025-10-21 16:16:22.719453] === Unreal launched Python process ===
+[2025-10-21 16:16:22.721455] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 16:16:22.721455] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 16:16:23.284579] Imported server.py successfully.
+[2025-10-21 16:16:23.285820] Running server.main()...
+[2025-10-21 16:16:23.288819] SERVER MAIN FAILED: [WinError 10013] Ett försök gjordes att få åtkomst till en socket på ett sätt som är förbjudet av åtkomstbehörigheterna
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\ExternPythonApplication.py", line 36, in <module>
+    server.main()
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 61, in main
+    server_socket.bind((HOST, PORT))
+PermissionError: [WinError 10013] Ett försök gjordes att få åtkomst till en socket på ett sätt som är förbjudet av åtkomstbehörigheterna
+[2025-10-21 16:17:15.489767] === Unreal launched Python process ===
+[2025-10-21 16:17:15.490768] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-21 16:17:15.491772] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-21 16:17:16.070162] Imported server.py successfully.
+[2025-10-21 16:17:16.070162] Running server.main()...
+[2025-10-22 12:40:21.091809] === Unreal launched Python process ===
+[2025-10-22 12:40:21.101027] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-22 12:40:21.103041] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-22 12:40:21.673631] Imported server.py successfully.
+[2025-10-22 12:40:21.674638] Imported drive_sync.py and color_library.py successfully.
+[2025-10-22 12:40:21.674638] Running server.main()...
+[2025-10-22 13:01:12.664668] === Unreal launched Python process ===
+[2025-10-22 13:01:12.665669] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-22 13:01:12.666673] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-22 13:01:23.013337] Imported server.py successfully.
+[2025-10-22 13:01:23.014345] Imported drive_sync.py and color_library.py successfully.
+[2025-10-22 13:01:23.014345] Running server.main()...
+[2025-10-22 14:59:25.276802] === Unreal launched Python process ===
+[2025-10-22 14:59:25.286492] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-22 14:59:25.288017] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-22 14:59:27.655776] Imported server.py successfully.
+[2025-10-22 14:59:27.656780] Imported drive_sync.py and color_library.py successfully.
+[2025-10-22 14:59:27.656780] Running server.main()...
+[2025-10-23 12:14:32.417515] === Unreal launched Python process ===
+[2025-10-23 12:14:32.420128] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-23 12:14:32.420128] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-23 12:14:50.320562] Imported server.py successfully.
+[2025-10-23 12:14:50.320562] Imported drive_sync.py and color_library.py successfully.
+[2025-10-23 12:14:50.321562] Running server.main()...
+[2025-10-23 21:55:11.718185] === Unreal launched Python process ===
+[2025-10-23 21:55:11.719204] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-23 21:55:11.720425] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-23 21:55:15.725220] Imported server.py successfully.
+[2025-10-23 21:55:15.728241] Imported drive_sync.py and color_library.py successfully.
+[2025-10-23 21:55:15.729242] Running server.main()...
+[2025-10-23 21:59:30.374140] === Unreal launched Python process ===
+[2025-10-23 21:59:30.376140] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-23 21:59:30.377141] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-23 21:59:34.197758] Imported server.py successfully.
+[2025-10-23 21:59:34.197758] Imported drive_sync.py and color_library.py successfully.
+[2025-10-23 21:59:34.198742] Running server.main()...
+[2025-10-23 22:01:19.899563] === Unreal launched Python process ===
+[2025-10-23 22:01:19.900564] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-23 22:01:19.900564] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-23 22:01:22.137132] Imported server.py successfully.
+[2025-10-23 22:01:22.138134] Imported drive_sync.py and color_library.py successfully.
+[2025-10-23 22:01:22.139133] Running server.main()...
+[2025-10-23 22:04:21.801180] === Unreal launched Python process ===
+[2025-10-23 22:04:21.802178] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-23 22:04:21.803273] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-23 22:04:22.446785] Imported server.py successfully.
+[2025-10-23 22:04:22.446785] Imported drive_sync.py and color_library.py successfully.
+[2025-10-23 22:04:22.447792] Running server.main()...
+[2025-10-24 09:50:35.239719] === Unreal launched Python process ===
+[2025-10-24 09:50:35.240713] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 09:50:35.241716] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 09:50:37.858510] Imported server.py successfully.
+[2025-10-24 09:50:37.858510] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 09:50:37.858510] Running server.main()...
+[2025-10-24 09:51:46.621242] === Unreal launched Python process ===
+[2025-10-24 09:51:46.622205] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 09:51:46.623206] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 09:51:48.463482] Imported server.py successfully.
+[2025-10-24 09:51:48.463482] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 09:51:48.463482] Running server.main()...
+[2025-10-24 09:52:53.215351] === Unreal launched Python process ===
+[2025-10-24 09:52:53.216352] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 09:52:53.216352] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 09:52:57.059921] Imported server.py successfully.
+[2025-10-24 09:52:57.059921] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 09:52:57.060922] Running server.main()...
+[2025-10-24 09:54:14.148495] === Unreal launched Python process ===
+[2025-10-24 09:54:14.149472] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 09:54:14.149472] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 09:54:22.158476] Imported server.py successfully.
+[2025-10-24 09:54:22.159983] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 09:54:22.159983] Running server.main()...
+[2025-10-24 09:56:20.501218] === Unreal launched Python process ===
+[2025-10-24 09:56:20.502219] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 09:56:20.505269] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 09:56:23.076680] Imported server.py successfully.
+[2025-10-24 09:56:23.077664] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 09:56:23.077664] Running server.main()...
+[2025-10-24 10:13:46.113616] === Unreal launched Python process ===
+[2025-10-24 10:13:46.115614] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:13:46.116614] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:20:17.384517] === Unreal launched Python process ===
+[2025-10-24 10:20:17.385511] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:20:17.386402] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:20:21.022671] Imported server.py successfully.
+[2025-10-24 10:20:21.022671] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:20:21.023671] Running server.main()...
+[2025-10-24 10:27:10.222476] === Unreal launched Python process ===
+[2025-10-24 10:27:10.223424] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:27:10.223424] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:27:12.143914] Imported server.py successfully.
+[2025-10-24 10:27:12.144912] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:27:12.144912] Running server.main()...
+[2025-10-24 10:32:35.268470] === Unreal launched Python process ===
+[2025-10-24 10:32:35.269464] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:32:35.269464] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:32:37.734221] Imported server.py successfully.
+[2025-10-24 10:32:37.734221] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:32:37.734221] Running server.main()...
+[2025-10-24 10:34:08.123449] === Unreal launched Python process ===
+[2025-10-24 10:34:08.125966] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:34:08.126967] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:34:10.105429] Imported server.py successfully.
+[2025-10-24 10:34:10.106724] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:34:10.106724] Running server.main()...
+[2025-10-24 10:39:11.803126] === Unreal launched Python process ===
+[2025-10-24 10:39:11.803126] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:39:11.804634] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:39:14.607037] Imported server.py successfully.
+[2025-10-24 10:39:14.607037] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:39:14.608037] Running server.main()...
+[=== Python Application Started ===]
+[[Socket] Listening on 127.0.0.1:65432]
+[Drive sync failed: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files?q=%271eAwwwHtQKnbTXRp...yourDriveFolderID...%27+in+parents+and+trashed%3Dfalse&fields=files%28id%2C+name%2C+mimeType%29&alt=json returned "File not found: .". Details: "[{'message': 'File not found: .', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">]
+[=== Python Application Started ===]
+[[Socket] Listening on 127.0.0.1:65432]
+[Drive sync failed: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/files?q=%271eAwwwHtQKnbTXRp...yourDriveFolderID...%27+in+parents+and+trashed%3Dfalse&fields=files%28id%2C+name%2C+mimeType%29&alt=json returned "File not found: .". Details: "[{'message': 'File not found: .', 'domain': 'global', 'reason': 'notFound', 'location': 'fileId', 'locationType': 'parameter'}]">]
+[2025-10-24 10:50:54.417651] === Unreal launched Python process ===
+[2025-10-24 10:50:54.418654] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:50:54.418654] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:50:58.009863] Imported server.py successfully.
+[2025-10-24 10:50:58.009863] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:50:58.009863] Running server.main()...
+[2025-10-24 10:53:39.106783] === Unreal launched Python process ===
+[2025-10-24 10:53:39.107784] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:53:39.107784] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:53:41.674876] Imported server.py successfully.
+[2025-10-24 10:53:41.675875] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:53:41.675875] Running server.main()...
+[2025-10-24 10:54:26.304522] === Unreal launched Python process ===
+[2025-10-24 10:54:26.306518] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 10:54:26.308522] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 10:54:26.725193] Imported server.py successfully.
+[2025-10-24 10:54:26.726194] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 10:54:26.727197] Running server.main()...
+[2025-10-24 11:45:11.349607] === Unreal launched Python process ===
+[2025-10-24 11:45:11.349607] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 11:45:11.351060] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 11:45:12.429677] Imported server.py successfully.
+[2025-10-24 11:45:12.430946] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 11:45:12.431964] Running server.main()...
+[2025-10-24 11:48:26.744866] === Unreal launched Python process ===
+[2025-10-24 11:48:26.745779] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 11:48:26.745779] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 11:48:27.499944] Imported server.py successfully.
+[2025-10-24 11:48:27.499944] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 11:48:27.500952] Running server.main()...
+[2025-10-24 11:50:40.616397] === Unreal launched Python process ===
+[2025-10-24 11:50:40.618402] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 11:50:40.619926] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 11:50:40.978356] Imported server.py successfully.
+[2025-10-24 11:50:40.978356] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 11:50:40.979512] Running server.main()...
+[2025-10-24 11:57:12.171602] === Unreal launched Python process ===
+[2025-10-24 11:57:12.173603] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 11:57:12.174608] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 11:57:47.703421] === Unreal launched Python process ===
+[2025-10-24 11:57:47.704688] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 11:57:47.706029] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:00:54.257224] === Unreal launched Python process ===
+[2025-10-24 12:00:54.258224] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:00:54.262231] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:00:55.073770] Imported server.py successfully.
+[2025-10-24 12:00:55.074777] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:00:55.074777] Running server.main()...
+[2025-10-24 12:06:44.203091] === Unreal launched Python process ===
+[2025-10-24 12:06:44.204096] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:06:44.204096] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:06:44.548929] Imported server.py successfully.
+[2025-10-24 12:06:44.549919] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:06:44.549919] Running server.main()...
+[2025-10-24 12:12:14.196780] === Unreal launched Python process ===
+[2025-10-24 12:12:14.197765] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:12:14.198770] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:12:14.669346] Imported server.py successfully.
+[2025-10-24 12:12:14.670352] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:12:14.670352] Running server.main()...
+[2025-10-24 12:24:42] === Unreal launched Python process ===
+[2025-10-24 12:24:42] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:24:42] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:24:43] Imported server.py successfully.
+[2025-10-24 12:24:43] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:24:43] Running server.main()...
+[2025-10-24 12:25:27] === Unreal launched Python process ===
+[2025-10-24 12:25:27] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:25:27] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:25:28] Imported server.py successfully.
+[2025-10-24 12:25:28] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:25:28] Running server.main()...
+[2025-10-24 12:26:11] === Unreal launched Python process ===
+[2025-10-24 12:26:11] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:26:11] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:26:12] Imported server.py successfully.
+[2025-10-24 12:26:12] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:26:12] Running server.main()...
+[2025-10-24 12:27:28] === Unreal launched Python process ===
+[2025-10-24 12:27:28] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 12:27:28] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 12:27:29] Imported server.py successfully.
+[2025-10-24 12:27:29] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 12:27:29] Running server.main()...
+[2025-10-24 13:10:09] === Unreal launched Python process ===
+[2025-10-24 13:10:09] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 13:10:09] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 13:15:35] === Unreal launched Python process ===
+[2025-10-24 13:15:35] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 13:15:35] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 13:16:11] === Unreal launched Python process ===
+[2025-10-24 13:16:11] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 13:16:11] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 13:16:12] Imported server.py successfully.
+[2025-10-24 13:16:12] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 13:16:12] Running server.main()...
+[2025-10-24 13:33:25] === Unreal launched Python process ===
+[2025-10-24 13:33:25] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 13:33:25] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 13:33:26] Imported server.py successfully.
+[2025-10-24 13:33:26] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 13:33:26] Running server.main()...
+[2025-10-24 13:43:32] === Unreal launched Python process ===
+[2025-10-24 13:43:32] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 13:43:32] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 13:43:33] Imported server.py successfully.
+[2025-10-24 13:43:33] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 13:43:33] Running server.main()...
+[2025-10-24 14:14:19] === Unreal launched Python process ===
+[2025-10-24 14:14:19] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 14:14:19] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 14:14:19] Imported server.py successfully.
+[2025-10-24 14:14:19] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 14:14:19] Running server.main()...
+[2025-10-24 14:16:47] === Unreal launched Python process ===
+[2025-10-24 14:16:47] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 14:16:47] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 14:16:48] Imported server.py successfully.
+[2025-10-24 14:16:48] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 14:16:48] Running server.main()...
+[2025-10-24 15:42:11] === Unreal launched Python process ===
+[2025-10-24 15:42:11] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 15:42:11] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 15:42:12] Imported server.py successfully.
+[2025-10-24 15:42:12] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 15:42:12] Running server.main()...
+[2025-10-24 15:53:28] === Unreal launched Python process ===
+[2025-10-24 15:53:28] Working directory set to: D:\ExamensArbete\ExternPythonApplication
+[2025-10-24 15:53:28] Python executable: C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\python.exe
+[2025-10-24 15:53:28] Imported server.py successfully.
+[2025-10-24 15:53:28] Imported drive_sync.py and color_library.py successfully.
+[2025-10-24 15:53:28] Running server.main()...

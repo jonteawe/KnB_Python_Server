@@ -1,0 +1,420 @@
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 62088)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (244 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 62101)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (244 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 62228)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (485 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 51203)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (485 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 52689)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 53611)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 53753)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57110)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57167)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57220)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57295)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57355)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57364)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57405)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57439)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57450)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57461)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57468)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 51692)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 50879)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 51050)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 62953)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 59003)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 54144)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 58667)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 58866)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 63759)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 50330)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57798)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\processed_colors.json
+[Server] Sent JSON (377 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57930)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 58790)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 55753)
+[Server] Sync request received from Unreal.
+[Server] Drive or color processing failed: name 'download_txt_files_from_drive' is not defined
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 42, in main
+    downloaded = download_txt_files_from_drive(FOLDER_ID, "ColorCollections")
+NameError: name 'download_txt_files_from_drive' is not defined
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 50364)
+[Server] Sync request received from Unreal.
+[Server] Drive or color processing failed: name 'download_txt_files_from_drive' is not defined
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 42, in main
+    downloaded = download_txt_files_from_drive(FOLDER_ID, "ColorCollections")
+NameError: name 'download_txt_files_from_drive' is not defined
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 64574)
+[Server] Sync request received from Unreal.
+[Server] Drive or color processing failed: name 'download_txt_files_from_drive' is not defined
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 42, in main
+    downloaded = download_txt_files_from_drive(FOLDER_ID, "ColorCollections")
+NameError: name 'download_txt_files_from_drive' is not defined
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 64055)
+[Server] Sync request received from Unreal.
+[Server] Drive or color processing failed: name 'download_txt_files_from_drive' is not defined
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 42, in main
+    downloaded = download_txt_files_from_drive(FOLDER_ID, "ColorCollections")
+NameError: name 'download_txt_files_from_drive' is not defined
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57426)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57047)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57104)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57169)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57276)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 57357)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 57462)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 60157)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 60268)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 60273)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (247 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 56546)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (488 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 50680)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 50802)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 61243)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 60828)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (243 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 58660)
+[Server] Sync request received from Unreal.
+[Server] Processed to None
+[Server] Connection error: stat: path should be string, bytes, os.PathLike or integer, not NoneType
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 52, in main
+    if not os.path.exists(json_path):
+  File "C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\lib\genericpath.py", line 19, in exists
+    os.stat(path)
+TypeError: stat: path should be string, bytes, os.PathLike or integer, not NoneType
+[Socket] Connection closed.
+
+[Socket] Listening on 127.0.0.1:65432
+[Socket] Connection received from ('127.0.0.1', 56479)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (667 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+
+[Socket] Connection received from ('127.0.0.1', 59484)
+[Server] Sync request received from Unreal.
+[Server] Processed to Processed\color_collections.json
+[Server] Sent JSON (970 bytes) to Unreal.
+[Server] Unreal confirmed receipt. Closing socket.
+[Socket] Connection closed.
+

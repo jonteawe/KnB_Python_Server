@@ -1,0 +1,41 @@
+Färgvärden (från vänster till höger) 
+
+ Färgkarta 1
+HEX: 656A89
+RGB: 101 106 137
+CMYK: 67 58 27 6
+LAB: 45 4 -19
+HSB: 232 26 54
+
+Färgkarta 2
+HEX: 3B4770
+RGB: 59 71 112
+CMYK: 88 77 30 15
+LAB: 31 4 -28
+HSB: 226 47 44
+
+Färgkarta 3
+HEX: 303B57
+RGB: 48 59 87
+CMYK: 89 76 40 31
+LAB: 25 1 -20
+HSB: 223 45 34
+
+Färgkarta 4
+HEX: D4BE91
+RGB: 212 190 145
+CMYK: 16 24 51 0
+LAB: 78 5 29
+HSB: 40 32 83
+
+Färgkarta 5
+HEX: 3E3523
+RGB: 62 53 35
+CMYK: 57 60 81 60
+LAB: 23 3 15
+HSB: 40 44 24
+
+Color Profile Information :- 
+RGB: Display P3
+CMYK: U.S. WebCoated (SWOP) v2
+LAB: CIELAB D50

@@ -1,0 +1,9 @@
+[2025-10-21 16:05:43.983182] Top-level crash: 'utf-8' codec can't decode byte 0xe4 in position 797: invalid continuation byte
+[2025-10-21 16:06:01.358290] Top-level crash: 'utf-8' codec can't decode byte 0xe4 in position 797: invalid continuation byte
+[2025-10-21 16:16:23.295778] Top-level crash: [WinError 10013] Ett försök gjordes att få åtkomst till en socket på ett sätt som är förbjudet av åtkomstbehörigheterna
+Traceback (most recent call last):
+  File "D:\ExamensArbete\ExternPythonApplication\ExternPythonApplication.py", line 36, in <module>
+    server.main()
+  File "D:\ExamensArbete\ExternPythonApplication\server.py", line 61, in main
+    server_socket.bind((HOST, PORT))
+PermissionError: [WinError 10013] Ett försök gjordes att få åtkomst till en socket på ett sätt som är förbjudet av åtkomstbehörigheterna
